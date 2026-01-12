@@ -7,8 +7,6 @@ from duckduckgo_search import DDGS
 from langchain_openai import ChatOpenAI
 from langchain_core.messages import HumanMessage, SystemMessage
 
-# deepseek apikey sk-71f1271cecc44cceb69ceca6b345831d
-# 硅基流动 apikey sk-bxskgbjigrtfdzdimltzpgyaugzqncwmvgbrdvmipijteyav
 
 
 
